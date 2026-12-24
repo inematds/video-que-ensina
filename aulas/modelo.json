@@ -1,0 +1,25 @@
+{
+  "titulo": "Por que a sombra muda de tamanho?",
+  "formato": "16x9",
+  "gravacao": "minha-gravacao.mp4",
+  "fala": "Por que a sua sombra muda de tamanho durante o dia? Porque o sol muda de altura. De manhã ele está baixo, e a luz chega deitada: a sombra estica. Ao meio-dia ele está no alto, e a sombra encolhe. Parece que a sombra muda sozinha. Na verdade, quem manda nela é a altura do sol. Agora você já sabe responder.",
+  "mundos": {
+    "praça": { "luz": "sol", "objetos": [
+      { "tipo": "chao", "larg": 16, "prof": 12, "cor": "medio" },
+      { "tipo": "pessoa", "nome": "você", "cor": "heroi", "pos": [0, 0, 0], "escala": 1.8, "rotulo": "você", "rotuloAlto": 3.6 },
+      { "tipo": "predio", "pos": [-4, 0, -4], "alt": 4, "larg": 2, "prof": 2, "cor": "azul" },
+      { "tipo": "arvore", "pos": [4, 0, -3], "escala": 1.6 },
+      { "tipo": "bola", "nome": "sol", "cor": "luz", "pos": [-8, 2.6, 4], "escala": 1.4, "rotulo": "sol", "rotuloAlto": 2.6,
+        "move": [{ "em": "Ao meio-dia", "dur": 2.5, "para": [-1.5, 8, 1.5] }] }
+    ] }
+  },
+  "cenas": [
+    { "tipo": "capa", "mundo": "praça", "fundo": "nitido", "lugar": "alto", "voce": "meia", "titulo": "Por que a sombra *muda de tamanho?*",
+      "camera": { "de": { "alvo": [-2, 2.2, 0], "dist": 23, "giro": 8, "altura": 22 }, "para": { "dist": 21 } } },
+    { "entra": "Porque o sol", "tipo": "maquete", "mundo": "praça", "voce": "canto", "camera": { "de": { "alvo": [-3, 2, 0], "dist": 22, "giro": 10, "altura": 18 } } },
+    { "entra": "a sombra estica", "tipo": "palavra", "mundo": "praça", "lado": "dir", "texto": "estica", "camera": { "de": { "alvo": [0, 1, 0], "dist": 19, "giro": 14, "altura": 30 } } },
+    { "entra": "Ao meio-dia", "tipo": "maquete", "mundo": "praça", "voce": "canto", "camera": { "de": { "alvo": [0, 3, 0], "dist": 24, "giro": 10, "altura": 18 } } },
+    { "entra": "Parece que", "tipo": "compara", "voce": "meia", "itens": [{ "nome": "Parece", "texto": "A sombra muda sozinha" }, { "nome": "Na verdade", "texto": "É a altura do sol", "em": "Na verdade" }] },
+    { "entra": "Agora você", "tipo": "fecho", "titulo": "Agora você *já sabe*" }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+ "titulo": "Como o celular sabe onde você está?",
+ "formato": "16x9",
+ "trilha": "gps/trilha.m4a",
+ "gravacao": "gps/voz.wav",
+ "fala": "Como o celular sabe onde você está? Ele não pergunta para ninguém. Ele escuta. Lá no alto, a vinte mil quilômetros da Terra, passam os satélites do GPS. Cada um repete a mesma coisa, sem parar: eu sou este aqui, e agora são tantas horas. O sinal leva quase sete centésimos de segundo para chegar. O celular mede esse atraso e descobre a distância. Com um satélite só, você pode estar em muitos lugares. Com três, sobra praticamente um ponto. E o quarto serve para acertar o relógio do celular. Por isso ele precisa de pelo menos quatro. E olha o tamanho do capricho: errar um milionésimo de segundo dá trezentos metros de diferença. Então, quando o mapa acertar a sua rua, lembre: o celular só soube ouvir a hora.",
+ "mundos": {
+  "cidade": {
+   "objetos": [
+    {
+     "tipo": "cidade",
+     "semente": 11,
+     "lado": 5,
+     "vazio": 2
+    },
+    {
+     "tipo": "carro",
+     "nome": "você",
+     "cor": "heroi",
+     "pos": [
+      -7,
+      0,
+      0
+     ],
+     "escala": 2.3,
+     "rotulo": "você",
+     "rotuloAlto": 3.0,
+     "move": [
+      {
+       "em": 0,
+       "dur": 6,
+       "para": [
+        0,
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "tipo": "satelite",
+     "nome": "s1",
+     "pos": [
+      -6.5,
+      9.2,
+      -2
+     ],
+     "escala": 1.7,
+     "flutua": 0.25,
+     "surge": "Lá no alto",
+     "rotulo": "1",
+     "rotuloAlto": 1.5,
+     "gira": 6
+    },
+    {
+     "tipo": "satelite",
+     "nome": "s2",
+     "pos": [
+      0,
+      10.6,
+      -4
+     ],
+     "escala": 1.7,
+     "flutua": 0.25,
+     "surge": "a vinte mil",
+     "rotulo": "2",
+     "rotuloAlto": 1.5,
+     "gira": 6
+    },
+    {
+     "tipo": "satelite",
+     "nome": "s3",
+     "pos": [
+      6.5,
+      9.2,
+      -2
+     ],
+     "escala": 1.7,
+     "flutua": 0.25,
+     "surge": "passam os satélites",
+     "rotulo": "3",
+     "rotuloAlto": 1.5,
+     "gira": 6
+    },
+    {
+     "tipo": "satelite",
+     "nome": "s4",
+     "pos": [
+      2.6,
+      7.2,
+      2.5
+     ],
+     "escala": 1.7,
+     "flutua": 0.25,
+     "surge": "E o quarto",
+     "rotulo": "4: o relógio",
+     "rotuloAlto": 1.5,
+     "gira": 6
+    },
+    {
+     "tipo": "sinal",
+     "de": "s1",
+     "ate": "você",
+     "surge": "Cada um repete",
+     "alto": 1.6
+    },
+    {
+     "tipo": "sinal",
+     "de": "s2",
+     "ate": "você",
+     "surge": "Com três",
+     "alto": 1.6
+    },
+    {
+     "tipo": "sinal",
+     "de": "s3",
+     "ate": "você",
+     "surge": "sobra praticamente",
+     "alto": 1.6
+    },
+    {
+     "tipo": "sinal",
+     "de": "s4",
+     "ate": "você",
+     "surge": "para acertar o relógio",
+     "cor": "luz",
+     "alto": 1.6
+    }
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "tipo": "capa",
+   "mundo": "cidade",
+   "fundo": "nitido",
+   "lugar": "alto",
+   "titulo": "Como o celular sabe *onde você está?*",
+   "camera": {
+    "de": {
+     "alvo": [
+      -1,
+      2.6,
+      0
+     ],
+     "dist": 19,
+     "giro": 28,
+     "altura": 30
+    },
+    "para": {
+     "alvo": [
+      0,
+      2.2,
+      0
+     ],
+     "dist": 16.5
+    }
+   }
+  },
+  {
+   "entra": "Ele escuta",
+   "tipo": "palavra",
+   "mundo": "cidade",
+   "texto": "ele escuta",
+   "lado": "esq",
+   "camera": {
+    "de": {
+     "alvo": [
+      0,
+      1,
+      0
+     ],
+     "dist": 12,
+     "giro": 40,
+     "altura": 22
+    },
+    "para": {
+     "giro": 30
+    }
+   }
+  },
+  {
+   "entra": "Lá no alto",
+   "tipo": "maquete",
+   "mundo": "cidade",
+   "camera": {
+    "de": {
+     "alvo": [
+      0,
+      2,
+      0
+     ],
+     "dist": 16,
+     "giro": 18,
+     "altura": 12
+    },
+    "para": {
+     "alvo": [
+      0,
+      5,
+      0
+     ],
+     "dist": 23
+    }
+   }
+  },
+  {
+   "entra": "Cada um repete",
+   "tipo": "maquete",
+   "mundo": "cidade",
+   "camera": {
+    "de": {
+     "alvo": [
+      0,
+      5,
+      0
+     ],
+     "dist": 23,
+     "giro": 18,
+     "altura": 12
+    },
+    "para": {
+     "alvo": [
+      -2.5,
+      5,
+      0
+     ],
+     "dist": 18,
+     "giro": 0
+    }
+   }
+  },
+  {
+   "entra": "eu sou este",
+   "tipo": "medida",
+   "mundo": "cidade",
+   "titulo": "O recado do satélite",
+   "itens": [
+    {
+     "nome": "quem fala",
+     "valor": "satélite 1"
+    },
+    {
+     "nome": "hora do envio",
+     "valor": "10:00:00",
+     "em": "agora são"
+    }
+   ],
+   "lado": "dir",
+   "camera": {
+    "de": {
+     "alvo": [
+      -6.2,
+      8.6,
+      -2
+     ],
+     "dist": 9,
+     "giro": 35,
+     "altura": -2
+    },
+    "para": {
+     "giro": 50
+    }
+   },
+   "colunas": 1
+  },
+  {
+   "entra": "O sinal leva",
+   "tipo": "numero",
+   "mundo": "cidade",
+   "valor": 0.07,
+   "depois": " s",
+   "rotulo": "quase isso, do satélite até o seu celular",
+   "lado": "esq",
+   "camera": {
+    "de": {
+     "alvo": [
+      -2.5,
+      4.6,
+      0
+     ],
+     "dist": 19,
+     "giro": 8,
+     "altura": 10
+    },
+    "para": {
+     "giro": 20
+    }
+   }
+  },
+  {
+   "entra": "O celular mede",
+   "tipo": "medida",
+   "mundo": "cidade",
+   "titulo": "Atraso vira distância",
+   "itens": [
+    {
+     "nome": "atraso",
+     "valor": 0.067,
+     "un": " s"
+    },
+    {
+     "nome": "distância",
+     "valor": 20000,
+     "un": " km",
+     "em": "distância"
+    }
+   ],
+   "lado": "esq",
+   "colunas": 1,
+   "camera": {
+    "de": {
+     "alvo": [
+      0,
+      1.2,
+      0
+     ],
+     "dist": 13,
+     "giro": 30,
+     "altura": 18
+    },
+    "para": {
+     "dist": 11
+    }
+   }
+  },
+  {
+   "entra": "Com um satélite",
+   "tipo": "maquete",
+   "mundo": "cidade",
+   "titulo": "Com 1, muitos lugares",
+   "camera": {
+    "de": {
+     "alvo": [
+      -1,
+      6.4,
+      0
+     ],
+     "dist": 23,
+     "giro": 10,
+     "altura": 12
+    },
+    "para": {
+     "giro": 20
+    }
+   }
+  },
+  {
+   "entra": "Com três",
+   "tipo": "maquete",
+   "mundo": "cidade",
+   "titulo": "Com 3, quase um ponto só",
+   "camera": {
+    "de": {
+     "alvo": [
+      0,
+      6.4,
+      0
+     ],
+     "dist": 26,
+     "giro": 20,
+     "altura": 14
+    },
+    "para": {
+     "giro": 0,
+     "dist": 24
+    }
+   }
+  },
+  {
+   "entra": "E o quarto",
+   "tipo": "maquete",
+   "mundo": "cidade",
+   "camera": {
+    "de": {
+     "alvo": [
+      0,
+      5.4,
+      0
+     ],
+     "dist": 24,
+     "giro": 0,
+     "altura": 14
+    },
+    "para": {
+     "alvo": [
+      0.6,
+      5,
+      0
+     ],
+     "giro": 24,
+     "dist": 22
+    }
+   }
+  },
+  {
+   "entra": "Por isso ele precisa",
+   "tipo": "numero",
+   "mundo": "cidade",
+   "valor": 4,
+   "conta": 0.8,
+   "rotulo": "satélites, no mínimo",
+   "lado": "esq",
+   "camera": {
+    "de": {
+     "alvo": [
+      0,
+      5,
+      0
+     ],
+     "dist": 24,
+     "giro": 24,
+     "altura": 14
+    },
+    "para": {
+     "giro": 34
+    }
+   }
+  },
+  {
+   "entra": "errar um",
+   "tipo": "numero",
+   "mundo": "cidade",
+   "valor": 300,
+   "depois": " m",
+   "conta": 2.2,
+   "rotulo": "de diferença, por um milionésimo de segundo",
+   "lado": "dir",
+   "camera": {
+    "de": {
+     "alvo": [
+      0,
+      0.8,
+      0
+     ],
+     "dist": 13,
+     "giro": -150,
+     "altura": 24
+    },
+    "para": {
+     "dist": 17
+    }
+   }
+  },
+  {
+   "entra": "Então quando o mapa",
+   "tipo": "fecho",
+   "mundo": "cidade",
+   "titulo": "O celular só soube *ouvir a hora*",
+   "lado": "esq",
+   "camera": {
+    "de": {
+     "alvo": [
+      0,
+      1,
+      0
+     ],
+     "dist": 15,
+     "giro": 10,
+     "altura": 24
+    },
+    "para": {
+     "dist": 12,
+     "giro": 24
+    }
+   },
+   "sub": "faça a sua: *inema.club*"
+  }
+ ]
+}

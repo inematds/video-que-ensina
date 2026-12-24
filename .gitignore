@@ -1,0 +1,8 @@
+node_modules/
+saida/
+.tmp/
+__pycache__/
+*.log
+longrun/
+aulas/*.mp4
+aulas/*.palavras.json
