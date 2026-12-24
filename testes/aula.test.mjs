@@ -45,6 +45,9 @@ test('mundo, tipo e arquivo que não existem são barrados', () => {
   const { aula } = marcar(a, estimar(a.fala)), e = regras(aula, () => false).erros.join(); assert.match(e, /"z" não existe/); assert.match(e, /nada.png/);
   const b = base(); b.cenas[1].tipo = 'explosao'; assert.match(roda(b).reg.join(), /explosao/);
 });
+test('número que não termina de contar é barrado', () => {
+  const a = base(); a.cenas[1] = { entra: 'Lá em cima', tipo: 'numero', valor: 300, conta: 9 }; assert.match(roda(a).reg.join(), /não termina de contar/);
+});
 test('legenda tem até 3 palavras e não atravessa ponto', () => {
   for (const g of legendas(estimar(base().fala))) { assert.ok(g.palavras.length <= 3); assert.ok(!g.palavras.slice(0, -1).some((p) => /[.!?]$/.test(p.p))); }
 });

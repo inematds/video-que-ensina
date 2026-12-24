@@ -57,7 +57,7 @@ export const TIPOS = {
     html: (c) => `${c.titulo ? `<h2>${forte(c.titulo)}</h2>` : ''}<div class="ficha vidro" style="--col:${c.colunas ?? Math.min(3, c.itens.length)}">${c.itens.map((i) => `<div><small>${esc(i.nome)}</small><b></b></div>`).join('')}</div>`,
     quadro(el, t, c) {
       const f = el.querySelector('.ficha'); if (c.titulo) entrada(el.firstChild, t, c.ini); entrada(f, t, c.ini + 0.1);
-      [...f.children].forEach((x, i) => { const it = c.itens[i], t0 = it.t ?? c.ini + 0.4 + i * 0.35, k = sai((t - t0) / 0.9); x.lastChild.textContent = typeof it.valor === 'number' ? numero(it.valor * k, casas(it.valor)) + (it.un ?? '') : it.valor; x.style.opacity = Math.min(1, Math.max(0.0, (t - t0) / 0.25)); });
+      [...f.children].forEach((x, i) => { const it = c.itens[i], t0 = it.t ?? c.ini + 0.4 + i * 0.35, k = sai((t - t0) / 0.7); x.lastChild.textContent = typeof it.valor === 'number' ? numero(it.valor * k, casas(it.valor)) + (it.un ?? '') : it.valor; x.style.opacity = Math.min(1, Math.max(0.0, (t - t0) / 0.25)); });
     },
   },
   compara: {

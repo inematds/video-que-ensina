@@ -39,7 +39,7 @@ Este kit serve para você transformar uma explicação em aula animada, com a su
 - **Folha** (`node aula.mjs folha`): uma imagem com um quadro de cada cena e aviso de texto cortado ou por cima do rosto.
 - **Gerar** (`node aula.mjs gerar`): o vídeo final, deitado (16:9) ou em pé (9:16, com legenda).
 - **Tempo da fala** (`ferramentas/palavras.py`): em que segundo cada palavra foi dita.
-- **Maquete 3D** (`motor/pecas.js`): 22 peças prontas.
+- **Maquete 3D** (`motor/pecas.js` e o sinal em `motor/palco.js`): 22 peças prontas.
 - **11 tipos de cena** (`motor/cenas.js`): maquete, capa, numero, passo, pedido, medida, compara, lista, palavra, midia e fecho.
 
 **O que vem junto**
@@ -47,7 +47,7 @@ Este kit serve para você transformar uma explicação em aula animada, com a su
 - **O estilo em números** (`estilo.md`): ritmo, cor, câmera e tamanho de texto.
 - **Duas aulas** (`aulas/gps.json`, completa e com voz; `aulas/modelo.json`, para copiar).
 - **O pedido pronto** (`PROMPT.md`), as **regras para a IA** (`CLAUDE.md`) e o **playbook** (`PLAYBOOK.md`).
-- **13 testes** (`testes/`).
+- **14 testes** (`testes/`).
 
 ---
 

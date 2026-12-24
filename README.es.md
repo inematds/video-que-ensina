@@ -39,7 +39,7 @@ Este kit sirve para que transformes una explicación en una clase animada, con t
 - **Hoja** (`node aula.mjs folha`): una imagen con un cuadro de cada escena y aviso de texto cortado o encima del rostro.
 - **Generar** (`node aula.mjs gerar`): el video final, horizontal (16:9) o vertical (9:16, con subtítulos).
 - **Tiempo de la narración** (`ferramentas/palavras.py`): en qué segundo se dijo cada palabra.
-- **Maqueta 3D** (`motor/pecas.js`): 22 piezas listas.
+- **Maqueta 3D** (`motor/pecas.js`, `motor/palco.js`): 22 piezas listas.
 - **11 tipos de escena** (`motor/cenas.js`): maquete, capa, numero, passo, pedido, medida, compara, lista, palavra, midia y fecho.
 
 **Lo que viene incluido**
@@ -47,7 +47,7 @@ Este kit sirve para que transformes una explicación en una clase animada, con t
 - **El estilo en números** (`estilo.md`): ritmo, color, cámara y tamaño del texto.
 - **Dos clases** (`aulas/gps.json`, completa y con voz; `aulas/modelo.json`, para copiar).
 - **El pedido listo** (`PROMPT.es.md`), las **reglas para la IA** (`CLAUDE.md`) y el **playbook** (`PLAYBOOK.es.md`).
-- **13 pruebas** (`testes/`).
+- **14 pruebas** (`testes/`).
 
 ---
 

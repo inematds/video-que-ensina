@@ -21,6 +21,9 @@ export function regras(a, existe = () => true) {
     if (c.tipo === 'passo' && !(c.numero >= 1 && c.numero <= c.passos?.length)) erros.push(`${n}: "numero" fora da lista de passos`);
     if (c.tipo === 'midia' && !existe(c.arquivo)) erros.push(`${n}: não achei ${c.arquivo}`);
     for (const x of c.itens ?? []) if ((x.texto?.length ?? 0) > MODELO.cartao) avisos.push(`${n}: cartão com ${x.texto.length} letras; até ${MODELO.cartao} lê melhor`);
+    // contador que some antes de chegar mostra um número errado
+    const chega = c.tipo === 'numero' ? c.ini + 0.1 + (c.conta ?? 1.4) : c.tipo === 'medida' ? Math.max(...c.itens.map((x, k) => (typeof x.valor === 'number' ? (x.t ?? c.ini + 0.4 + k * 0.35) + 0.7 : 0))) : 0;
+    if (chega > c.fim - 0.4) erros.push(`${n}: o número não termina de contar antes de a cena sair (faltam ${(chega - c.fim + 0.4).toFixed(1)} s). Adiante a deixa ou alongue a cena`);
     const cam = c.camera; if (cam?.para?.dist && Math.abs(1 - cam.para.dist / (cam.de?.dist ?? 16)) > MODELO.zoomMax && d < 3) avisos.push(`${n}: a câmera anda ${Math.round(Math.abs(1 - cam.para.dist / (cam.de?.dist ?? 16)) * 100)}% em ${d.toFixed(1)} s; pode parecer um tranco`);
     // o que muda dentro da cena: itens, objetos que surgem ou andam
     const ev = [c.ini, ...(c.itens ?? []).map((x) => x.t).filter(Number.isFinite)];

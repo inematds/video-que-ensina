@@ -6,10 +6,11 @@ import { spawn, execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { homedir } from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { estimar, alinhar, marcar } from './motor/tempo.js';
 import { regras } from './ferramentas/regras.mjs';
 
-const RAIZ = path.dirname(new URL(import.meta.url).pathname);
+const RAIZ = path.dirname(fileURLToPath(import.meta.url));
 const [cmd, arq] = process.argv.slice(2);
 const op = (n, d) => { const i = process.argv.indexOf('--' + n); return i > 0 ? process.argv[i + 1] : d; };
 const parar = (m) => { console.error('ERRO: ' + m); process.exit(1); };

@@ -6,3 +6,4 @@ __pycache__/
 longrun/
 aulas/*.mp4
 aulas/*.palavras.json
+aulas/gps/limpa.json

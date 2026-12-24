@@ -39,7 +39,7 @@ This kit helps you turn an explanation into an animated lesson, with your own vo
 - **Sheet** (`node aula.mjs folha`): an image with one frame from each scene and a warning for text that's cut off or covering the face.
 - **Generate** (`node aula.mjs gerar`): the final video, landscape (16:9) or portrait (9:16, with captions).
 - **Speech timing** (`ferramentas/palavras.py`): the second at which each word was spoken.
-- **3D model** (`motor/pecas.js`): 22 ready-made pieces.
+- **3D model** (`motor/pecas.js`, `motor/palco.js`): 22 ready-made pieces.
 - **11 scene types** (`motor/cenas.js`): maquete, capa, numero, passo, pedido, medida, compara, lista, palavra, midia and fecho.
 
 **What comes with it**
@@ -47,7 +47,7 @@ This kit helps you turn an explanation into an animated lesson, with your own vo
 - **The style in numbers** (`estilo.md`): pacing, color, camera and text size.
 - **Two lessons** (`aulas/gps.json`, complete and with voice; `aulas/modelo.json`, to copy).
 - **The ready-made request** (`PROMPT.en.md`), the **rules for the AI** (`CLAUDE.md`) and the **playbook** (`PLAYBOOK.en.md`).
-- **13 tests** (`testes/`).
+- **14 tests** (`testes/`).
 
 ---
 
