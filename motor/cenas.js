@@ -7,7 +7,9 @@ const entrada = (el, t, ini, dy = 46, dur = 0.5) => {
   const k = sai((t - ini) / dur);
   el.style.opacity = k; el.style.transform = `translateY(${(1 - k) * dy}px) scale(${0.94 + 0.06 * k})`; el.style.filter = k < 1 ? `blur(${(1 - k) * 14}px)` : '';
 };
-const numero = (v, casas) => v.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas });
+let LINGUA = 'pt-BR'; // campo "idioma" da aula: muda ponto e vírgula dos números
+export const usarLingua = (x) => { LINGUA = x; };
+const numero = (v, casas) => v.toLocaleString(LINGUA, { minimumFractionDigits: casas, maximumFractionDigits: casas });
 const casas = (v) => (String(v).split('.')[1] ?? '').length;
 const filhos = (el, t, c) => [...el.children].forEach((f, i) => entrada(f, t, c.itens?.[i]?.t ?? c.ini + 0.1 + i * 0.16));
 

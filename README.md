@@ -95,6 +95,7 @@ Para marcar o tempo da sua gravação: `pip install faster-whisper`. Na primeira
 - `voce`: `meia`, `canto` ou `fora`. `lado`: `esq` ou `dir` põe o cartão de um lado e a maquete do outro.
 - `rascunho` mostra a maquete ainda cinza e passa a cor por cima.
 - `luz` com o nome de um objeto faz a sombra sair dele.
+- `idioma` (`en-US`, `es-MX`) muda o ponto e a vírgula dos números. A gravação pode ser em qualquer língua: o programa descobre sozinho.
 - `legenda: true` liga a legenda. `trilha` recebe um arquivo de música seu.
 
 Sem placa de vídeo também funciona, só que mais devagar. `--trabalhadores 2` usa menos memória. `CHROME=<caminho>` usa outro Chromium.

@@ -3,19 +3,19 @@
 Paste it into Claude Code or Codex, with your question in the marked spot.
 
 ```
-Read the repository https://github.com/inematds/video-que-ensina (the README, the CLAUDE.md, the estilo.md and the lesson aulas/gps.json).
+Read the repository https://github.com/inematds/video-que-ensina (the README, CLAUDE.md, estilo.md, and the lesson aulas/gps.json).
 I want a video lesson that answers this question: WRITE YOUR QUESTION HERE.
 Who will watch it: WRITE WHO THEY ARE.
 
 Do one step at a time and wait for my yes on each one:
-1. Explain in simple language what the kit does and what is missing on my computer. Only install after my yes.
-2. Check the facts in trusted sources and show me the links.
-3. Write the script, the way people talk, 1 minute at most. Say what the orange thing in the model will be.
+1. Explain in plain language what the kit does and what is missing on my computer. Only install after my yes.
+2. Check the facts against trusted sources and show me the links.
+3. Write the narration the way people really talk, 1 minute at most. Tell me what the orange thing in the scale model will be.
 4. Build the scenes and show me the sheet with one frame from each, still without my recording.
 5. Tell me how to record. When I put the file in the folder, mark the timing of the words and show me the sheet again.
-6. Generate the video.
+6. Make the video.
 
-Look at each sheet before showing it to me and fix anything that is cut off or confusing.
+Look at each sheet before you show it to me and fix anything that is cut off or confusing.
 ```
 
 ## Requests for adjustments

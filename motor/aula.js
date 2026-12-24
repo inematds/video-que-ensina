@@ -1,6 +1,6 @@
 // Junta tudo: recebe a aula já marcada (window.AULA) e desenha qualquer segundo com window.desenhar(t).
 import { criarPalco, suave } from './palco.js';
-import { TIPOS } from './cenas.js';
+import { TIPOS, usarLingua } from './cenas.js';
 import { legendas } from './tempo.js';
 
 const q = (s) => document.querySelector(s);
@@ -12,6 +12,7 @@ window.montar = async (aula) => {
   if (aula.voce?.foco) q('#voce').style.setProperty('--foco', aula.voce.foco);
   q('#palco').width = L; q('#palco').height = A;
   const palco = criarPalco(q('#palco'), L, A); palco.preparar(aula.mundos);
+  usarLingua(aula.idioma ?? 'pt-BR');
   document.body.classList.toggle('em-pe', pe);
 
   // onde você aparece: nunca passa de metade da tela

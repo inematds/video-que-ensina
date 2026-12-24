@@ -11,7 +11,7 @@ question → speech + scenes (aula.json) → check → sheet → recording → w
 
 ## 2. Before you start
 
-- Node 20 or newer, Python 3.9 or newer and FFmpeg. Tested on Linux with Node 24, Python 3.12 and FFmpeg 6.1 on 12/24/2026.
+- Node 20 or newer, Python 3.9 or newer and FFmpeg. Tested on Linux with Node 24, Python 3.12 and FFmpeg 6.1 on December 24, 2026.
 - Claude Code or Codex, through your subscription. The program does not call any paid service.
 - About 2 GB free for the browser and the speech model.
 
@@ -65,7 +65,7 @@ Reference: [`motor/cenas.js`](motor/cenas.js) and [`motor/estilo.css`](motor/est
 
 ### Step 5 · You on screen · 🤖
 
-> In motor/aula.js, create window.montar(aula) and window.desenhar(t). The face stays in meia (at most half of the screen), canto or fora, and slides between the positions in 0.6 s. The maquete frames itself in the space that is left. Create window.medir(), which returns the texts that go outside the frame, do not fit in the box or go over the face.
+> In motor/aula.js, create window.montar(aula) and window.desenhar(t). The face stays in meia (at most half of the screen), canto or fora, and slides between the positions in 0.6 s. The scale model frames itself in the space that is left. Create window.medir(), which returns the texts that go outside the frame, do not fit in the box or go over the face.
 
 Reference: [`motor/aula.js`](motor/aula.js).
 

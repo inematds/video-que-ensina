@@ -39,7 +39,7 @@ This kit helps you turn an explanation into an animated lesson, with your own vo
 - **Sheet** (`node aula.mjs folha`): an image with one frame from each scene and a warning for text that's cut off or covering the face.
 - **Generate** (`node aula.mjs gerar`): the final video, landscape (16:9) or portrait (9:16, with captions).
 - **Speech timing** (`ferramentas/palavras.py`): the second at which each word was spoken.
-- **3D model** (`motor/pecas.js`, `motor/palco.js`): 22 ready-made pieces.
+- **3D model** (`motor/pecas.js`, plus the signal in `motor/palco.js`): 22 ready-made pieces.
 - **11 scene types** (`motor/cenas.js`): maquete, capa, numero, passo, pedido, medida, compara, lista, palavra, midia and fecho.
 
 **What comes with it**
@@ -53,7 +53,7 @@ This kit helps you turn an explanation into an animated lesson, with your own vo
 
 ## Technical installation
 
-**Tested on:** Linux (Ubuntu, ARM64), Node 24, Python 3.12 and FFmpeg 6.1, on 24/12/2026. Windows and macOS have not been tested.
+**Tested on:** Linux (Ubuntu, ARM64), Node 24, Python 3.12 and FFmpeg 6.1, on December 24, 2026. Windows and macOS have not been tested.
 
 ```bash
 git clone https://github.com/inematds/video-que-ensina && cd video-que-ensina
@@ -95,6 +95,7 @@ To time your recording: `pip install faster-whisper`. The first time, it downloa
 - `voce`: `meia`, `canto` or `fora`. `lado`: `esq` or `dir` puts the card on one side and the model on the other.
 - `rascunho` shows the model still gray and then washes the color over it.
 - `luz` with the name of an object makes the shadow come from it.
+- `idioma` (`en-US`, `es-MX`) sets the number format. You can record in English: the program detects the language by itself. The program's own messages are in Portuguese; your AI explains them.
 - `legenda: true` turns on captions. `trilha` takes a music file of your own.
 
 It also works without a graphics card, just more slowly. `--trabalhadores 2` uses less memory. `CHROME=<path>` uses a different Chromium.

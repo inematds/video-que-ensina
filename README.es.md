@@ -39,7 +39,7 @@ Este kit sirve para que transformes una explicación en una clase animada, con t
 - **Hoja** (`node aula.mjs folha`): una imagen con un cuadro de cada escena y aviso de texto cortado o encima del rostro.
 - **Generar** (`node aula.mjs gerar`): el video final, horizontal (16:9) o vertical (9:16, con subtítulos).
 - **Tiempo de la narración** (`ferramentas/palavras.py`): en qué segundo se dijo cada palabra.
-- **Maqueta 3D** (`motor/pecas.js`, `motor/palco.js`): 22 piezas listas.
+- **Maqueta 3D** (`motor/pecas.js`, más la señal en `motor/palco.js`): 22 piezas listas.
 - **11 tipos de escena** (`motor/cenas.js`): maquete, capa, numero, passo, pedido, medida, compara, lista, palavra, midia y fecho.
 
 **Lo que viene incluido**
@@ -95,6 +95,7 @@ Para marcar el tiempo de tu grabación: `pip install faster-whisper`. La primera
 - `voce`: `meia`, `canto` o `fora`. `lado`: `esq` o `dir` pone la tarjeta de un lado y la maqueta del otro.
 - `rascunho` muestra la maqueta todavía gris y le pasa el color por encima.
 - `luz` con el nombre de un objeto hace que la sombra salga de él.
+- `idioma` (`en-US`, `es-MX`) cambia el formato de los números. Puedes grabar en español: el programa detecta el idioma solo. Los mensajes del programa salen en portugués; tu IA los explica.
 - `legenda: true` activa los subtítulos. `trilha` recibe un archivo de música tuyo.
 
 Sin tarjeta gráfica también funciona, solo que más lento. `--trabalhadores 2` usa menos memoria. `CHROME=<ruta>` usa otro Chromium.

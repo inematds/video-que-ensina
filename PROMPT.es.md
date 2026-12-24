@@ -8,11 +8,11 @@ Quiero una clase en video que responda a esta pregunta: ESCRIBE TU PREGUNTA AQU�
 Quién la va a ver: ESCRIBE QUIÉN ES.
 
 Haz una etapa a la vez y espera mi sí en cada una:
-1. Explica en lenguaje simple qué hace el kit y qué le falta a mi computadora. Instala solo después de mi sí.
+1. Explica en lenguaje sencillo qué hace el kit y qué le falta a mi computadora. Instala solo después de mi sí.
 2. Verifica los datos en fuentes confiables y muéstrame los enlaces.
-3. Escribe el guion hablado, como habla la gente, con un máximo de 1 minuto. Di qué será la cosa naranja de la maqueta.
+3. Escribe la narración, como habla la gente, de 1 minuto como máximo. Di qué será la cosa naranja de la maqueta.
 4. Arma las escenas y muéstrame la hoja con un cuadro de cada una, todavía sin mi grabación.
-5. Dime cómo grabar. Cuando yo ponga el archivo en la carpeta, marca el tiempo de las palabras y muestra la hoja otra vez.
+5. Dime cómo grabar. Cuando ponga el archivo en la carpeta, marca el tiempo de las palabras y muéstrame la hoja otra vez.
 6. Genera el video.
 
 Mira cada hoja antes de mostrármela y corrige lo que esté cortado o confuso.
