@@ -6,6 +6,7 @@ Pégalo en Claude Code o en Codex, con tu pregunta en el lugar marcado.
 Lee el repositorio https://github.com/inematds/video-que-ensina (el README, el CLAUDE.md, el estilo.md y la clase aulas/gps.json).
 Quiero una clase en video que responda a esta pregunta: ESCRIBE TU PREGUNTA AQUÍ.
 Quién la va a ver: ESCRIBE QUIÉN ES.
+La narración y los textos en pantalla van en español; usa "idioma": "es-MX" en el archivo de la clase.
 
 Haz una etapa a la vez y espera mi sí en cada una:
 1. Explica en lenguaje sencillo qué hace el kit y qué le falta a mi computadora. Instala solo después de mi sí.

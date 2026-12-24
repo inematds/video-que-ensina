@@ -6,6 +6,7 @@ Paste it into Claude Code or Codex, with your question in the marked spot.
 Read the repository https://github.com/inematds/video-que-ensina (the README, CLAUDE.md, estilo.md, and the lesson aulas/gps.json).
 I want a video lesson that answers this question: WRITE YOUR QUESTION HERE.
 Who will watch it: WRITE WHO THEY ARE.
+The narration and on-screen text are in English; use "idioma": "en-US" in the lesson file.
 
 Do one step at a time and wait for my yes on each one:
 1. Explain in plain language what the kit does and what is missing on my computer. Only install after my yes.
