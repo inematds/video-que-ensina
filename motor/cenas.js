@@ -45,7 +45,7 @@ export const TIPOS = {
   pedido: { // caixa de pedido com o texto sendo digitado; *palavra* sai marcada
     html: (c) => `<div class="pedido"><small>${esc(c.titulo ?? 'Pedido para a sua IA')}</small><p></p><div class="pe"><span>+</span><u>↑</u></div></div>`,
     quadro(el, t, c) {
-      const cru = c.texto, limpo = cru.replace(/\*/g, ''), dur = c.digita ?? Math.min(c.fim - c.ini - 1.2, limpo.length / 26);
+      const cru = c.texto, limpo = cru.replace(/\*/g, ''), dur = Math.max(0.5, Math.min(c.fim - c.ini - 1.2, c.digita ?? limpo.length / 26)) /* termina antes de a cena sair */;
       const n = Math.floor(limpo.length * Math.min(1, Math.max(0, (t - c.ini - 0.35) / dur)));
       if (el._n !== n) {
         let k = 0, dentro = false, s = '';
