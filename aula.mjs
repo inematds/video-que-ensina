@@ -71,7 +71,7 @@ const achaChrome = () => {
   if (process.env.CHROME) return process.env.CHROME;
   if (existsSync(chromium.executablePath())) return undefined;
   const b = path.join(homedir(), '.cache/ms-playwright');
-  if (existsSync(b)) for (const d of readdirSync(b).filter((x) => /^chromium-\d+$/.test(x)).sort((x, y) => y.split('-')[1] - x.split('-')[1])) for (const p of ['chrome-linux/chrome', 'chrome-linux64/chrome']) if (existsSync(path.join(b, d, p))) return path.join(b, d, p);
+  if (existsSync(b)) for (const d of readdirSync(b).filter((x) => /^chromium-\d+$/.test(x)).sort((x, y) => y.split('-')[1] - x.split('-')[1])) for (const x of readdirSync(path.join(b, d))) if (existsSync(path.join(b, d, x, 'chrome'))) return path.join(b, d, x, 'chrome');
   parar('falta o navegador. Rode: npx playwright install chromium');
 };
 const abrir = async () => {
@@ -121,7 +121,7 @@ srv.close();
 writeFileSync(path.join(SAIDA, 'partes.txt'), partes.map((f) => `file '${f}'`).join('\n'));
 const final = path.join(SAIDA, 'video.mp4'), trilha = aula.trilha && existsSync(local(aula.trilha)) ? local(aula.trilha) : null, D = pronta.duracao;
 const ent = ['-f', 'concat', '-safe', '0', '-i', path.join(SAIDA, 'partes.txt')], filtro = [];
-if (voz) { ent.push('-i', voz); filtro.push(`[1:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:${D}[v]`); }
+if (voz) { ent.push('-i', voz); filtro.push(`[1:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-13.5:TP=-1.5:LRA=11,aresample=48000,apad,atrim=0:${D}[v]`); }
 if (trilha) { ent.push('-stream_loop', '-1', '-i', trilha); filtro.push(`[${voz ? 2 : 1}:a]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-${voz ? 34 : 20}:TP=-3,aresample=48000,atrim=0:${D},afade=t=in:d=1,afade=t=out:st=${D - 2}:d=2[m]`); }
 if (voz && trilha) filtro.push('[v][m]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.86:level=false[a]');
 const som = voz && trilha ? '[a]' : voz ? '[v]' : trilha ? '[m]' : null;
