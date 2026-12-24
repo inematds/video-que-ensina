@@ -52,6 +52,8 @@ window.montar = async (aula) => {
     const k = an ? suave((t - at.c.ini) / 0.6) : 1, mix = (a, b) => a + (b - a) * k;
     const arA = (an ?? at).ar, area = { x: mix(arA.x, at.ar.x), y: mix(arA.y, at.ar.y), l: mix(arA.l, at.ar.l), a: mix(arA.a, at.ar.a) };
     const mundo = palco.desenhar(at.c, t, at.c.mundo && an?.c.mundo ? area : at.ar);
+    // sem maquete, o quadro 3D some: antes do primeiro desenho ele é preto e taparia o palco azul
+    q('#palco').style.visibility = at.c.mundo ? 'visible' : 'hidden';
     const cartao = at.c.mundo && at.c.tipo !== 'maquete' && at.c.fundo !== 'nitido';
     const borr = (x) => (x?.c.mundo && x.c.tipo !== 'maquete' && x.c.fundo !== 'nitido' ? 1 : 0), b = i === 0 ? borr(at) : mix(borr(an), borr(at));
     // troca de maquete: entra saindo do desfoque, sem corte seco
